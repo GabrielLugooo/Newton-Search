@@ -16,9 +16,9 @@
 - **Cuentas Web con Email (Vista Dividida en Desktop):** Inicia sesión con tu correo electrónico en **ChatGPT, Claude, Gemini o Groq** en pantalla dividida sin necesidad de API Keys.
 - **Modo Claro y Oscuro:** Interfaz limpia adaptable a tu entorno.
 
-<img align="center" src="img/newton-001.jpg" alt="gabriellugo" />
-<img align="center" src="img/newton-002.jpg" alt="gabriellugo" />
-<img align="center" src="img/newton-003.jpg" alt="gabriellugo" />
+<img align="center" src="img/newton-001.jpg" alt="newton-001" />
+<img align="center" src="img/newton-002.jpg" alt="newton-002" />
+<img align="center" src="img/newton-003.jpg" alt="newton-003" />
 
 ## Descarga Gratuita (Windows 10 / 11)
 
