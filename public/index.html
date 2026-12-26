@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newton</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="mode-switcher">
+      <button id="btnApiMode" class="mode-pill active">Buscador API</button>
+      <button id="btnWebMode" class="mode-pill">Cuentas Web (Vista Dividida)</button>
+    </div>
+
+    <div class="top-controls">
+      <button id="themeToggle" class="icon-btn" title="Cambiar tema">🌓</button>
+      <button id="settingsBtn" class="icon-btn" title="Configurar APIs">⚙️</button>
+    </div>
+  </header>
+
+  <!-- VISTA 1: BUSCADOR API UNIFICADO -->
+  <main id="mainContainer" class="center-layout">
+    <div class="brand-header">
+      <h1 class="newton-logo">
+        <span>Newt</span><span class="newton-icon" title="Isaac Newton">
+          <svg viewBox="0 0 64 64" width="1em" height="1em" fill="none">
+  <!-- Tallo y hoja libres arriba -->
+  <path d="M32 18 C32 12, 36 8, 40 8" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M33 15 C38 10, 45 11, 45 16 C41 19, 36 18, 33 15 Z" fill="var(--accent-color)"/>
+  
+  <!-- Silueta de la manzana -->
+  <path d="M32 22 C25 18, 15 21, 15 33 C15 45, 23 53, 29 53 C31 53, 31 51, 32 51 C33 51, 33 53, 35 53 C41 53, 49 45, 49 33 C49 21, 39 18, 32 22 Z" stroke="currentColor" stroke-width="3.5" fill="rgba(138, 180, 248, 0.14)"/>
+  
+  <!-- Órbita diagonal limpia centrada en el cuerpo (sin tocar la hoja) -->
+  <ellipse cx="32" cy="38" rx="25" ry="6.5" transform="rotate(-38 32 38)" stroke="var(--accent-color)" stroke-width="2.2"/>
+</svg>
+        </span><span>n</span>
+      </h1>
+    </div>
+
+    <div class="search-wrapper">
+      <div class="search-box">
+        <select id="aiSelector" class="ai-select" title="Seleccionar motor de IA">
+          <option value="gemini">Google Gemini</option>
+          <option value="openai">OpenAI (GPT-4o)</option>
+          <option value="anthropic">Anthropic (Claude)</option>
+          <option value="deepseek">DeepSeek</option>
+          <option value="grok">xAI (Grok)</option>
+          <option value="groq">Meta (Llama 3.3)</option>
+          <option value="mistral">Mistral AI</option>
+          <option value="perplexity">Perplexity</option>
+          <option value="cohere">Cohere</option>
+          <option value="qwen">Alibaba (Qwen)</option>
+        </select>
+
+        <input type="text" id="searchInput" placeholder="Pregunta cualquier cosa a Newton..." autocomplete="off">
+        <button id="searchBtn" class="search-submit" title="Buscar">🔍</button>
+      </div>
+
+      <div class="search-options">
+        <label class="compare-toggle">
+          <input type="checkbox" id="compareMode">
+          <span>Modo comparativa (respuesta corta entre IAs)</span>
+        </label>
+      </div>
+
+      <div id="compareSelectorBox" class="compare-providers hidden">
+        <label><input type="checkbox" value="gemini" checked> Gemini</label>
+        <label><input type="checkbox" value="openai" checked> OpenAI</label>
+        <label><input type="checkbox" value="anthropic" checked> Claude</label>
+        <label><input type="checkbox" value="deepseek" checked> DeepSeek</label>
+        <label><input type="checkbox" value="grok"> Grok</label>
+        <label><input type="checkbox" value="groq"> Llama 3.3</label>
+        <label><input type="checkbox" value="mistral"> Mistral</label>
+        <label><input type="checkbox" value="perplexity"> Perplexity</label>
+        <label><input type="checkbox" value="cohere"> Cohere</label>
+        <label><input type="checkbox" value="qwen"> Qwen</label>
+      </div>
+    </div>
+
+    <section id="resultsArea" class="results-container hidden"></section>
+  </main>
+
+  <!-- VISTA 2: CUENTAS WEB CON EMAIL EN VISTA DIVIDIDA (DESKTOP) -->
+  <section id="webSplitContainer" class="web-split-wrapper hidden">
+    <div class="split-toolbar">
+      <div class="pane-control">
+        <span>Panel Izquierdo:</span>
+        <select id="leftWebSelect" class="ai-select">
+          <option value="https://chatgpt.com">ChatGPT (OpenAI)</option>
+          <option value="https://claude.ai">Claude (Anthropic)</option>
+          <option value="https://google.com">Google Gemini</option>
+          <option value="https://groq.com">Groq (Llama / Mixtral)</option>
+          <option value="https://deepseek.com">DeepSeek</option>
+          <option value="https://perplexity.ai">Perplexity</option>
+        </select>
+      </div>
+
+      <label class="compare-toggle">
+        <input type="checkbox" id="toggleRightPane" checked>
+        <span>Activar pantalla dividida</span>
+      </label>
+
+      <div class="pane-control" id="rightControlGroup">
+        <span>Panel Derecho:</span>
+        <select id="rightWebSelect" class="ai-select">
+          <option value="https://claude.ai" selected>Claude (Anthropic)</option>
+          <option value="https://chatgpt.com">ChatGPT (OpenAI)</option>
+          <option value="https://google.com">Google Gemini</option>
+          <option value="https://groq.com">Groq (Llama / Mixtral)</option>
+          <option value="https://deepseek.com">DeepSeek</option>
+          <option value="https://perplexity.ai">Perplexity</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="webPanesGrid" class="web-panes-grid">
+      <div class="web-pane" id="leftPaneBox"></div>
+      <div class="web-pane" id="rightPaneBox"></div>
+    </div>
+  </section>
+
+  <!-- Modal Configuración de APIs -->
+  <div id="settingsModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Conexión de APIs</h2>
+        <button id="closeModal" class="icon-btn">✕</button>
+      </div>
+      <p class="modal-desc">Tus claves se guardan localmente en tu equipo. Si prefieres usar tu cuenta gratuita con correo electrónico, cambia a la pestaña <strong>Cuentas Web (Vista Dividida)</strong>.</p>
+      <div class="api-list" id="apiInputsContainer"></div>
+      <div class="modal-footer">
+        <button id="saveKeysBtn" class="primary-btn">Guardar configuración</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

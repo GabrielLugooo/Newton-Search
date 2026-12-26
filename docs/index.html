@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newton — Buscador Multi-IA para Windows y Web</title>
+  <style>
+    :root[data-theme="dark"] {
+      --bg: #202124;
+      --surface: #292a2d;
+      --border: #3c4043;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #8ab4f8;
+      --btn-text: #202124;
+    }
+    :root[data-theme="light"] {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --border: #dfe1e5;
+      --text: #202124;
+      --muted: #5f6368;
+      --accent: #1a73e8;
+      --btn-text: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: var(--bg); color: var(--text); transition: 0.2s; line-height: 1.6; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; }
+    .nav-links { display: flex; gap: 16px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--accent); }
+    .theme-btn { background: transparent; border: 1px solid var(--border); color: var(--text); padding: 6px 12px; border-radius: 20px; cursor: pointer; }
+
+    @keyframes glow {
+      0% { opacity: 0; transform: scale(0.95); text-shadow: 0 0 0 transparent; }
+      50% { opacity: 1; text-shadow: 0 0 36px rgba(138, 180, 248, 0.7); }
+      100% { opacity: 1; transform: scale(1); text-shadow: 0 0 12px rgba(138, 180, 248, 0.2); }
+    }
+
+    .hero { text-align: center; padding: 70px 20px 60px; max-width: 860px; margin: 0 auto; }
+    .logo { display: inline-flex; align-items: center; font-size: 6rem; font-weight: 600; letter-spacing: -3px; animation: glow 1.5s ease-out forwards; }
+    .logo svg { width: 0.9em; height: 0.9em; margin: 0 2px; transform: translateY(8px); }
+    .subtitle { font-size: 1.3rem; color: var(--muted); margin: 18px auto 34px; max-width: 640px; }
+
+    .cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+    .btn-primary { background: var(--accent); color: var(--btn-text); padding: 14px 28px; border-radius: 28px; font-weight: 600; font-size: 1.05rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.25); }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 14px 26px; border-radius: 28px; font-weight: 500; font-size: 1rem; text-decoration: none; }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .version-note { font-size: 0.85rem; color: var(--muted); margin-top: 14px; }
+
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 1050px; margin: 30px auto 80px; padding: 0 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 26px; }
+    .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.15rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Newton</strong>
+    <div class="nav-links">
+      <a href="https://github.com/GabrielLugooo/Newton-Search/" target="_blank">Versiones</a>
+      <a href="https://github.com/GabrielLugooo/Newton-Search/" target="_blank">Codigo en GitHub</a>
+      <button class="theme-btn" id="themeBtn">🌓 Tema</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1 class="logo">
+      <span>Newt</span>
+        <svg viewBox="0 0 64 64" width="1em" height="1em" fill="none">
+  <!-- Tallo y hoja libres arriba -->
+  <path d="M32 18 C32 12, 36 8, 40 8" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M33 15 C38 10, 45 11, 45 16 C41 19, 36 18, 33 15 Z" fill="var(--accent)"/>
+  
+  <!-- Silueta de la manzana -->
+  <path d="M32 22 C25 18, 15 21, 15 33 C15 45, 23 53, 29 53 C31 53, 31 51, 32 51 C33 51, 33 53, 35 53 C41 53, 49 45, 49 33 C49 21, 39 18, 32 22 Z" stroke="currentColor" stroke-width="3.5" fill="rgba(138, 180, 248, 0.14)"/>
+  
+  <!-- Órbita diagonal limpia centrada en el cuerpo (sin tocar la hoja) -->
+  <ellipse cx="32" cy="38" rx="25" ry="6.5" transform="rotate(-38 32 38)" stroke="var(--accent)" stroke-width="2.2"/>
+</svg>
+      <span>n</span>
+    </h1>
+    <p class="subtitle">Tu buscador Multi-IA estilo Google. Consulta, compara respuestas cortas o inicia sesión con tu correo electrónico en pantalla dividida.</p>
+
+    <div class="cta-group">
+      <a href="https://github.com/GabrielLugooo/Newton-Search/" class="btn-primary">⬇ Descargar para Windows (.exe)</a>
+      <a href="https://github.com/GabrielLugooo/Newton-Search/README.md" target="_blank" class="btn-secondary">Ver Proyecto en GitHub</a>
+    </div>
+    <p class="version-note">Gratuito y de código abierto • Compatible con Windows 10 y Windows 11 (64-bit)</p>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>10 Motores en un Solo Lugar</h3>
+      <p>Alterna al instante entre Gemini, GPT-4o, Claude, DeepSeek, Grok, Llama 3.3, Mistral, Perplexity, Cohere y Qwen desde una barra limpia.</p>
+    </div>
+    <div class="card">
+      <h3>Modo Comparativa</h3>
+      <p>Activa la comparativa para obtener respuestas cortas y directas de varias inteligencias artificiales en paralelo con una sola pregunta.</p>
+    </div>
+    <div class="card">
+      <h3>Cuentas Web en Vista Dividida</h3>
+      <p>Usa tus cuentas habituales con correo electrónico (ChatGPT, Claude, Gemini, Groq) lado a lado sin necesidad de configurar API Keys.</p>
+    </div>
+  </section>
+
+  <footer>
+    Proyecto de código abierto desarrollado por <a href="https://github.com/GabrielLugooo" style="color:var(--accent);text-decoration:none;">@gabriellugooo</a>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeBtn');
+    btn.addEventListener('click', () => {
+      const root = document.documentElement;
+      root.setAttribute('data-theme', root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
