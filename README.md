@@ -16,6 +16,10 @@
 - **Cuentas Web con Email (Vista Dividida en Desktop):** Inicia sesión con tu correo electrónico en **ChatGPT, Claude, Gemini o Groq** en pantalla dividida sin necesidad de API Keys.
 - **Modo Claro y Oscuro:** Interfaz limpia adaptable a tu entorno.
 
+<img align="center" src="img/newton-001.jpg" alt="gabriellugo" />
+<img align="center" src="img/newton-002.jpg" alt="gabriellugo" />
+<img align="center" src="img/newton-003.jpg" alt="gabriellugo" />
+
 ## Descarga Gratuita (Windows 10 / 11)
 
 - **[Descargar Newton para Windows (.exe)](https://github.com/GabrielLugooo/Newton-Search/releases/download/v1.0.0/Newton.Setup.1.0.0.exe)**
