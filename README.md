@@ -18,13 +18,13 @@
 
 ## Descarga Gratuita (Windows 10 / 11)
 
-- **[Descargar Newton para Windows (.exe)](https://github.com/GabrielLugooo/Newton-Search/)**
+- **[Descargar Newton para Windows (.exe)](https://github.com/GabrielLugooo/Newton-Search/releases/download/v1.0.0/Newton.Setup.1.0.0.exe)**
 
-- **[Versiones:] (https://github.com/GabrielLugooo/Newton-Search/)**
+- **[Versiones:] (https://github.com/GabrielLugooo/Newton-Search/releases)**
 
 - **[Codigo en Github:] (https://github.com/GabrielLugooo/Newton-Search/)**
 
-- **[Ver Web de Newton:] (https://github.com/GabrielLugooo/Newton-Search/)**
+- **[Ver Web de Newton:] (https://gabriellugooo.github.io/Newton-Search/)**
 
 ## Instalación para Desarrolladores
 
