@@ -3,7 +3,7 @@
 # NEWTON — Buscador Multi-IA
 
 <a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Español-000000" alt="Newton en Español" /></a>
-<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README%20Spanish.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Ingles-green" alt="Newton en Ingles" /></a>
+<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Ingles-green" alt="Newton en Ingles" /></a>
 
 ## Objetivo
 
@@ -47,6 +47,7 @@ Go Live (VSCode)  # Ejecuta la web html de Newton en Port:5500
 Newton-Search es solo de proposito educativo y de codigo abierto, uso libre y gratuito.
 
 ---
+
 <img align="right" src="https://i.imgur.com/7jvxhKB.png" alt="QRCode" width="150" height="150" />
 <h3 align="left">Conecta Conmigo</h3>
 
@@ -62,10 +63,9 @@ Newton-Search es solo de proposito educativo y de codigo abierto, uso libre y gr
 </p>
 
 <p align="left">
-<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Version%20del%20Perfil-Version%20Español-green" alt="Version Español" /></a>
-<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/Readme%20English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Version%20del%20Perfil-Version%20Ingles-green" alt="Version Ingles" /></a>
+<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Español-green" alt="Version Español" /></a><a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Ingles-green" alt="Version Ingles" /></a>
 </p>
 
-<a href="https://linktr.ee/gabriellugooo" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Credits-Gabriel%20Lugo-green" alt="Credits" /></a>
-<img align="center" src="https://komarev.com/ghpvc/?username=GabrielLugoo&label=Profile%20views&color=green&base=1" alt="GabrielLugooo" />
-<a href="" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Last%20Edited-02%2010%202060-green" alt="Last Edited" /></a>
+<a href="https://linktr.ee/gabriellugooo" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Creditos-Gabriel%20Lugo-green" alt="Creditos" /></a>
+<img align="center" src="https://komarev.com/ghpvc/?username=GabrielLugoo&label=Vistas%20del%20Perfil&color=green&base=1" alt="GabrielLugooo" />
+<a href="" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Ultima%20Edicion-02%2010%202060-green" alt="Ultima Edicion" /></a>
