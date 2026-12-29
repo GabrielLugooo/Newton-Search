@@ -5,11 +5,11 @@
 <a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Español-000000" alt="Newton en Español" /></a>
 <a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Ingles-green" alt="Newton en Ingles" /></a>
 
-## Objetivo
+### Objetivo
 
 **Newton** es un buscador minimalista de código abierto para Windows y Web que reúne los principales motores de Inteligencia Artificial en un solo lugar.
 
-## Características
+### Características
 
 - **Buscador Unificado y Modo Comparativa:** Consulta un modelo individual o compara respuestas cortas simultáneas entre **GPT-4o, Gemini, Claude, DeepSeek, Grok, Llama 3.3 (Groq), Mistral, Perplexity, Cohere y Qwen**.
 
@@ -20,7 +20,7 @@
 <img align="center" src="img/newton-002.jpg" alt="newton-002" />
 <img align="center" src="img/newton-003.jpg" alt="newton-003" />
 
-## Descarga Gratuita (Windows 10 / 11)
+### Descarga Gratuita (Windows 10 / 11)
 
 - **[Descargar Newton para Windows (.exe)](https://github.com/GabrielLugooo/Newton-Search/releases/download/v1.0.0/Newton.Setup.1.0.0.exe)**
 
@@ -30,7 +30,7 @@
 
 - **[Ver Web de Newton:] (https://gabriellugooo.github.io/Newton-Search/)**
 
-## Instalación para Desarrolladores
+### Instalación para Desarrolladores
 
 ```bash
 git clone https://github.com/gabriellugooo/Newton-Search/
@@ -63,7 +63,8 @@ Newton-Search es solo de proposito educativo y de codigo abierto, uso libre y gr
 </p>
 
 <p align="left">
-<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Español-green" alt="Version Español" /></a><a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Ingles-green" alt="Version Ingles" /></a>
+<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Español-green" alt="Version Español" /></a>
+<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Perfil-Version%20Ingles-green" alt="Version Ingles" /></a>
 </p>
 
 <a href="https://linktr.ee/gabriellugooo" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Creditos-Gabriel%20Lugo-green" alt="Creditos" /></a>
