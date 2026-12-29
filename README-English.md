@@ -2,7 +2,7 @@
 
 # NEWTON — Multi-AI Search Engine
 
-<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20English-000000" alt="Newton English" /></a><a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20Spanish-green" alt="Newton Spanish" /></a>
+<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20English-000000" alt="Newton English" /></a><a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20Spanish-green" alt="Newton Spanish" /></a>
 
 ### Objective
 
