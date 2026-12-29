@@ -2,7 +2,8 @@
 
 # NEWTON — Multi-AI Search Engine
 
-<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20English-000000" alt="Newton English" /></a><a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20Spanish-green" alt="Newton Spanish" /></a>
+<a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20English-000000" alt="Newton English" /></a> 
+<a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20in%20Spanish-green" alt="Newton Spanish" /></a>
 
 ### Objective
 
@@ -62,8 +63,8 @@ Newton-Search is an open-source project intended for educational purposes only; 
 </p>
 
 <p align="left">
-<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Profile-Spanish%20Version-green" alt="Spanish Version" /></a>
-<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/Readme%20English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Profile-English%20Version-green" alt="English Version" /></a>
+<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/Readme%20English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Profile-English%20Version-green" alt="English Version" /></a> 
+<a href="https://github.com/GabrielLugooo/GabrielLugooo/blob/main/README.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Profile-Spanish%20Version-green" alt="Spanish Version" /></a> 
 </p>
 
 <a href="https://linktr.ee/gabriellugooo" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Credits-Gabriel_Lugo-green" alt="Credits" /></a>

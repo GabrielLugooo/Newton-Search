@@ -2,7 +2,7 @@
 
 # NEWTON — Buscador Multi-IA
 
-<a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Español-000000" alt="Newton en Español" /></a>
+<a href="https://github.com/GabrielLugooo/Newton-Search" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Español-000000" alt="Newton en Español" /></a> 
 <a href="https://github.com/GabrielLugooo/Newton-Search/blob/main/README-English.md" target="_blank" rel="noreferrer noopener"> <img align="center" src="https://img.shields.io/badge/Newton%20en%20Ingles-green" alt="Newton en Ingles" /></a>
 
 ### Objetivo
